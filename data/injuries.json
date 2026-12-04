@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T05:16-05:00",
-  "report_snapshot_et": "2026-12-04T05:15-05:00",
+  "updated_at": "2026-12-04T17:31-05:00",
+  "report_snapshot_et": "2026-12-04T17:30-05:00",
   "source": "Official NBA injury reports via nbainjuries",
   "coverage_note": "Game-specific reports. First-seen is first observed by this updater, not injury onset. Missing players are not necessarily healthy.",
   "players": [
@@ -13,7 +13,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Ariel Hukporti",
@@ -24,7 +24,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Dean Wade",
@@ -35,7 +35,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Rafael Castro",
@@ -46,7 +46,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Mouhamed Gueye",
@@ -57,7 +57,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "CJ McCollum",
@@ -68,7 +68,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Asa Newell",
@@ -79,7 +79,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Henri Veesaar",
@@ -90,7 +90,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Jalen Wilson",
@@ -101,7 +101,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Tobias Harris",
@@ -112,7 +112,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Jayden Quaintance",
@@ -123,7 +123,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Tarik Biberovic",
@@ -134,7 +134,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Sergio de Larrea",
@@ -145,7 +145,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Tobi Lawal",
@@ -156,7 +156,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Dereck Lively II",
@@ -167,7 +167,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Caleb Martin",
@@ -178,7 +178,7 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Marcus Sasser",
@@ -189,7 +189,73 @@
       "active": true,
       "first_reported_at": "2026-12-04T05:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-04T05:15-05:00"
+      "last_reported_at": "2026-12-04T17:30-05:00"
+    },
+    {
+      "name": "Cade Cunningham",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Knee Tendinopathy",
+      "team": "Detroit Pistons",
+      "game_date": "12/05/2026",
+      "active": true,
+      "first_reported_at": "2026-12-04T17:30-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-04T17:30-05:00"
+    },
+    {
+      "name": "Jalen Duren",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
+      "team": "Detroit Pistons",
+      "game_date": "12/05/2026",
+      "active": true,
+      "first_reported_at": "2026-12-04T17:30-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-04T17:30-05:00"
+    },
+    {
+      "name": "Isaac Jones",
+      "status": "Questionable",
+      "reason": "G League - Two-Way",
+      "team": "Detroit Pistons",
+      "game_date": "12/05/2026",
+      "active": true,
+      "first_reported_at": "2026-12-04T17:30-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-04T17:30-05:00"
+    },
+    {
+      "name": "Ebuka Okorie",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Left Oblique Strain",
+      "team": "Detroit Pistons",
+      "game_date": "12/05/2026",
+      "active": true,
+      "first_reported_at": "2026-12-04T17:30-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-04T17:30-05:00"
+    },
+    {
+      "name": "Ugonna Onyenso",
+      "status": "Out",
+      "reason": "G League - Two-Way",
+      "team": "Detroit Pistons",
+      "game_date": "12/05/2026",
+      "active": true,
+      "first_reported_at": "2026-12-04T17:30-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-04T17:30-05:00"
+    },
+    {
+      "name": "Taurean Prince",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Knee Arthroscopy",
+      "team": "Detroit Pistons",
+      "game_date": "12/05/2026",
+      "active": true,
+      "first_reported_at": "2026-12-04T17:30-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-04T17:30-05:00"
     },
     {
       "name": "Reece Beekman",
@@ -600,87 +666,9 @@
       "last_reported_at": "2026-12-02T08:00-05:00"
     },
     {
-      "name": "Cade Cunningham",
-      "status": "Questionable",
-      "reason": "Injury/Illness - Right Knee Tendinopathy",
-      "team": "Detroit Pistons",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-04T05:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Jalen Duren",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Hamstring Strain",
-      "team": "Detroit Pistons",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-04T05:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Kevin Huerter",
       "status": "Questionable",
       "reason": "Injury/Illness - Left Calf Contusion",
-      "team": "Detroit Pistons",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-04T05:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Isaac Jones",
-      "status": "Questionable",
-      "reason": "G League - Two-Way",
-      "team": "Detroit Pistons",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-04T05:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Ebuka Okorie",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Oblique Strain",
-      "team": "Detroit Pistons",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-04T05:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Ugonna Onyenso",
-      "status": "Out",
-      "reason": "G League - Two-Way",
-      "team": "Detroit Pistons",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-04T05:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Taurean Prince",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Knee Arthroscopy",
       "team": "Detroit Pistons",
       "game_date": "12/02/2026",
       "active": false,
