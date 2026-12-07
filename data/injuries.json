@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T17:23-05:00",
-  "report_snapshot_et": "2026-12-06T17:15-05:00",
+  "updated_at": "2026-12-06T23:17-05:00",
+  "report_snapshot_et": "2026-12-06T23:15-05:00",
   "source": "Official NBA injury reports via nbainjuries",
   "coverage_note": "Game-specific reports. First-seen is first observed by this updater, not injury onset. Missing players are not necessarily healthy.",
   "players": [
@@ -13,7 +13,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Pat Spencer",
@@ -24,7 +24,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Drew Timme",
@@ -35,7 +35,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Mark Williams",
@@ -46,7 +46,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Quadir Copeland",
@@ -57,7 +57,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Isaiah Crawford",
@@ -68,7 +68,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Tari Eason",
@@ -79,7 +79,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Julian Phillips",
@@ -90,7 +90,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Kasparas Jakucionis",
@@ -101,7 +101,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Kam Jones",
@@ -112,7 +112,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Bogoljub Markovic",
@@ -123,7 +123,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Cormac Ryan",
@@ -134,7 +134,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Myles Turner",
@@ -145,7 +145,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jonas Aidoo",
@@ -156,7 +156,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Kobe Bufkin",
@@ -167,7 +167,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Josh Green",
@@ -178,7 +178,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Harrison Ingram",
@@ -189,7 +189,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jaren Jackson Jr.",
@@ -200,7 +200,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Lauri Markkanen",
@@ -211,7 +211,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Svi Mykhailiuk",
@@ -222,7 +222,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Paolo Banchero",
@@ -233,7 +233,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Colin Castleton",
@@ -244,7 +244,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jonathan Isaac",
@@ -255,7 +255,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Alex Morales",
@@ -266,7 +266,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Izaiyah Nelson",
@@ -277,7 +277,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Noah Penda",
@@ -288,7 +288,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jarrett Allen",
@@ -299,7 +299,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Evan Mobley",
@@ -310,7 +310,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Norchad Omier",
@@ -321,7 +321,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Meleek Thomas",
@@ -332,7 +332,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Nae'Qwan Tomlin",
@@ -343,7 +343,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Deandre Ayton",
@@ -354,7 +354,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Reece Beekman",
@@ -365,7 +365,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Justin Champagnie",
@@ -376,7 +376,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Felix Okpara",
@@ -387,7 +387,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Tristan Vukcevic",
@@ -398,7 +398,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jamir Watkins",
@@ -409,7 +409,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "OG Anunoby",
@@ -420,7 +420,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jordan Clarkson",
@@ -431,7 +431,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Bradley Beal",
@@ -442,7 +442,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Cam Christie",
@@ -453,7 +453,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Nick Martinelli",
@@ -464,7 +464,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jordan Miller",
@@ -475,7 +475,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Yanic Konan Niederhauser",
@@ -486,7 +486,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "LaMelo Ball",
@@ -497,7 +497,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jaylen Clark",
@@ -508,7 +508,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Donte DiVincenzo",
@@ -519,7 +519,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Anthony Edwards",
@@ -530,18 +530,18 @@
       "active": true,
       "first_reported_at": "2026-12-05T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jaden McDaniels",
-      "status": "Questionable",
+      "status": "Out",
       "reason": "Injury/Illness - Illness",
       "team": "Minnesota Timberwolves",
       "game_date": "12/06/2026",
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Cameron Carr",
@@ -552,7 +552,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Quentin Grimes",
@@ -563,7 +563,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Matisse Thybulle",
@@ -574,18 +574,18 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Brooks Barnhizer",
-      "status": "Probable",
+      "status": "Available",
       "reason": "G League - Two-Way",
       "team": "Oklahoma City Thunder",
       "game_date": "12/06/2026",
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Nique Clifford",
@@ -596,18 +596,18 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Josh Dix",
-      "status": "Probable",
+      "status": "Out",
       "reason": "G League - Two-Way",
       "team": "Oklahoma City Thunder",
       "game_date": "12/06/2026",
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Chet Holmgren",
@@ -618,7 +618,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Thomas Sorber",
@@ -629,7 +629,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Nikola Topic",
@@ -640,7 +640,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Cason Wallace",
@@ -651,7 +651,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jalen Williams",
@@ -662,7 +662,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jaylin Williams",
@@ -673,7 +673,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Alex Karaban",
@@ -684,7 +684,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Zach LaVine",
@@ -695,7 +695,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jonathan Mogbo",
@@ -706,7 +706,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Sean Pedulla",
@@ -717,7 +717,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Ben Simmons",
@@ -728,7 +728,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "DaRon Holmes II",
@@ -739,7 +739,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Bryce Hopkins",
@@ -750,7 +750,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Spencer Jones",
@@ -761,7 +761,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Cam Whitmore",
@@ -772,7 +772,7 @@
       "active": true,
       "first_reported_at": "2026-12-05T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Giannis Antetokounmpo",
@@ -783,7 +783,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Tre Donaldson",
@@ -794,7 +794,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Keshad Johnson",
@@ -805,7 +805,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Pelle Larsson",
@@ -816,7 +816,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Johnny Furphy",
@@ -827,7 +827,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Quenton Jackson",
@@ -838,7 +838,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Ben Sheppard",
@@ -849,7 +849,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Michael Ajayi",
@@ -860,7 +860,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Kylan Boswell",
@@ -871,7 +871,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "PJ Hall",
@@ -882,7 +882,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Kon Knueppel",
@@ -893,7 +893,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Liam McNeeley",
@@ -904,7 +904,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Hannes Steinbach",
@@ -915,7 +915,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Coby White",
@@ -926,7 +926,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "RJ Barrett",
@@ -937,7 +937,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Trayce Jackson-Davis",
@@ -948,7 +948,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Kawhi Leonard",
@@ -959,7 +959,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Egor Demin",
@@ -970,7 +970,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Joshua Jefferson",
@@ -981,7 +981,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Chaney Johnson",
@@ -992,7 +992,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Drake Powell",
@@ -1003,7 +1003,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Ben Saraf",
@@ -1014,7 +1014,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Nolan Traore",
@@ -1025,7 +1025,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Moritz Wagner",
@@ -1036,7 +1036,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Tobe Awaka",
@@ -1047,7 +1047,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Norman Powell",
@@ -1058,7 +1058,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jaylin Sellers",
@@ -1069,7 +1069,7 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Caleb Wilson",
@@ -1080,7 +1080,62 @@
       "active": true,
       "first_reported_at": "2026-12-03T12:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
+    },
+    {
+      "name": "Jimmy Butler III",
+      "status": "Out",
+      "reason": "Injury/Illness - Right ACL Repair / Surgery",
+      "team": "Golden State Warriors",
+      "game_date": "12/07/2026",
+      "active": true,
+      "first_reported_at": "2026-12-06T23:15-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-06T23:15-05:00"
+    },
+    {
+      "name": "Stephen Curry",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Right Oblique Tear",
+      "team": "Golden State Warriors",
+      "game_date": "12/07/2026",
+      "active": true,
+      "first_reported_at": "2026-12-06T23:15-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-06T23:15-05:00"
+    },
+    {
+      "name": "Moses Moody",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+      "team": "Golden State Warriors",
+      "game_date": "12/07/2026",
+      "active": true,
+      "first_reported_at": "2026-12-06T23:15-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-06T23:15-05:00"
+    },
+    {
+      "name": "Gary Payton II",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Knee Effusion / Swelling",
+      "team": "Golden State Warriors",
+      "game_date": "12/07/2026",
+      "active": true,
+      "first_reported_at": "2026-12-06T23:15-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-06T23:15-05:00"
+    },
+    {
+      "name": "Kristaps Porzingis",
+      "status": "Out",
+      "reason": "Not With Team",
+      "team": "Golden State Warriors",
+      "game_date": "12/07/2026",
+      "active": true,
+      "first_reported_at": "2026-12-06T23:15-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Malik Dia",
@@ -1091,7 +1146,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "AJ Johnson",
@@ -1102,7 +1157,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Bennedict Mathurin",
@@ -1113,7 +1168,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Karlo Matkovic",
@@ -1124,7 +1179,7 @@
       "active": true,
       "first_reported_at": "2026-12-06T17:15-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Jaron Pierre Jr.",
@@ -1135,7 +1190,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Julian Reese",
@@ -1146,7 +1201,7 @@
       "active": true,
       "first_reported_at": "2026-12-02T08:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-06T17:15-05:00"
+      "last_reported_at": "2026-12-06T23:15-05:00"
     },
     {
       "name": "Cade Cunningham",
@@ -1950,32 +2005,6 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Jimmy Butler III",
-      "status": "Out",
-      "reason": "Injury/Illness - Right ACL Repair / Surgery",
-      "team": "Golden State Warriors",
-      "game_date": "12/01/2026",
-      "active": false,
-      "first_reported_at": "2026-11-28T22:45-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-01T00:45-05:00",
-      "cleared_from_feed_at": "2026-12-06T17:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Stephen Curry",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Oblique Tear",
-      "team": "Golden State Warriors",
-      "game_date": "12/01/2026",
-      "active": false,
-      "first_reported_at": "2026-11-28T22:45-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-01T00:45-05:00",
-      "cleared_from_feed_at": "2026-12-06T17:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "De'Anthony Melton",
       "status": "Questionable",
       "reason": "Injury/Illness - Right Ankle Soreness",
@@ -1989,19 +2018,6 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Moses Moody",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
-      "team": "Golden State Warriors",
-      "game_date": "12/01/2026",
-      "active": false,
-      "first_reported_at": "2026-11-28T22:45-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-01T00:45-05:00",
-      "cleared_from_feed_at": "2026-12-06T17:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Brandin Podziemski",
       "status": "Questionable",
       "reason": "Injury/Illness - Left Knee Contusion / Bone Bruise",
@@ -2009,19 +2025,6 @@
       "game_date": "12/01/2026",
       "active": false,
       "first_reported_at": "2026-12-01T00:45-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-01T00:45-05:00",
-      "cleared_from_feed_at": "2026-12-06T17:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Kristaps Porzingis",
-      "status": "Out",
-      "reason": "Not With Team",
-      "team": "Golden State Warriors",
-      "game_date": "12/01/2026",
-      "active": false,
-      "first_reported_at": "2026-11-28T22:45-05:00",
       "first_seen_source": "tracked_snapshot",
       "last_reported_at": "2026-12-01T00:45-05:00",
       "cleared_from_feed_at": "2026-12-06T17:15-05:00",
