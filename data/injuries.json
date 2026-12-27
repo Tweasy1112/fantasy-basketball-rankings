@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T14:48-05:00",
-  "report_snapshot_et": "2026-12-27T14:45-05:00",
+  "updated_at": "2026-12-27T18:55-05:00",
+  "report_snapshot_et": "2026-12-27T18:45-05:00",
   "source": "Official NBA injury reports via nbainjuries",
   "coverage_note": "Game-specific reports. First-seen is first observed by this updater, not injury onset. Missing players are not necessarily healthy.",
   "players": [
@@ -13,7 +13,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Shai Gilgeous-Alexander",
@@ -24,7 +24,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Isaiah Hartenstein",
@@ -35,7 +35,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Chet Holmgren",
@@ -46,7 +46,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ajay Mitchell",
@@ -57,7 +57,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Thomas Sorber",
@@ -68,7 +68,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Cason Wallace",
@@ -79,7 +79,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jalen Williams",
@@ -90,7 +90,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jaylin Williams",
@@ -101,7 +101,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Quadir Copeland",
@@ -112,7 +112,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Julian Phillips",
@@ -123,7 +123,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jabari Smith Jr.",
@@ -134,7 +134,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Bruce Thornton",
@@ -145,7 +145,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Chaney Johnson",
@@ -156,7 +156,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Drake Powell",
@@ -167,7 +167,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ben Saraf",
@@ -178,7 +178,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Nolan Traore",
@@ -189,7 +189,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Mohamed Diawara",
@@ -200,7 +200,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Miles McBride",
@@ -211,18 +211,18 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Landry Shamet",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Injury/Illness - Right Calf Strain",
       "team": "New York Knicks",
       "game_date": "12/27/2026",
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Moussa Diabate",
@@ -233,7 +233,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kon Knueppel",
@@ -244,7 +244,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Naz Reid",
@@ -255,7 +255,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Coby White",
@@ -266,7 +266,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ousmane Dieng",
@@ -277,7 +277,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jaime Jaquez Jr.",
@@ -288,7 +288,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kam Jones",
@@ -299,7 +299,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kyle Kuzma",
@@ -310,7 +310,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Caris LeVert",
@@ -321,7 +321,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Myles Turner",
@@ -332,7 +332,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kel'el Ware",
@@ -343,7 +343,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Paolo Banchero",
@@ -354,7 +354,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Goga Bitadze",
@@ -365,7 +365,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jonathan Isaac",
@@ -376,7 +376,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Izaiyah Nelson",
@@ -387,7 +387,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Noah Penda",
@@ -398,18 +398,18 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kevin Porter Jr.",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Injury/Illness - Right Hip soreness",
       "team": "Orlando Magic",
       "game_date": "12/27/2026",
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jase Richardson",
@@ -420,7 +420,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Franz Wagner",
@@ -431,7 +431,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jonas Aidoo",
@@ -442,7 +442,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Josh Green",
@@ -453,7 +453,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Chucky Hepburn",
@@ -464,7 +464,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Harrison Ingram",
@@ -475,7 +475,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jusuf Nurkic",
@@ -486,7 +486,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Darryn Peterson",
@@ -497,7 +497,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Leaky Black",
@@ -508,7 +508,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jonathan Mogbo",
@@ -519,7 +519,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Keegan Murray",
@@ -530,7 +530,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Sean Pedulla",
@@ -541,7 +541,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ben Simmons",
@@ -552,7 +552,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Justin Champagnie",
@@ -563,7 +563,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kyshawn George",
@@ -574,18 +574,18 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Will Riley",
-      "status": "Questionable",
+      "status": "Available",
       "reason": "Injury/Illness - Migraine",
       "team": "Washington Wizards",
       "game_date": "12/27/2026",
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Tristan Vukcevic",
@@ -596,7 +596,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jamir Watkins",
@@ -607,7 +607,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Zack Austin",
@@ -618,7 +618,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Norchad Omier",
@@ -629,7 +629,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Nae'Qwan Tomlin",
@@ -640,7 +640,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jaylon Tyson",
@@ -651,7 +651,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ernest Udeh Jr.",
@@ -662,7 +662,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Mouhamed Gueye",
@@ -673,7 +673,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jalen Johnson",
@@ -684,7 +684,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Corey Kispert",
@@ -695,7 +695,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "CJ McCollum",
@@ -706,7 +706,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Asa Newell",
@@ -717,7 +717,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Henri Veesaar",
@@ -728,7 +728,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Aaron Wiggins",
@@ -739,7 +739,18 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Stephon Castle",
+      "status": "Available",
+      "reason": "-",
+      "team": "San Antonio Spurs",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "De'Aaron Fox",
@@ -750,7 +761,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Keldon Johnson",
@@ -761,18 +772,18 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jordan McLaughlin",
-      "status": "Doubtful",
+      "status": "Out",
       "reason": "Injury/Illness - Illness",
       "team": "San Antonio Spurs",
       "game_date": "12/27/2026",
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jayden Quaintance",
@@ -783,7 +794,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Victor Wembanyama",
@@ -794,7 +805,7 @@
       "active": true,
       "first_reported_at": "2026-12-26T18:30-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Vit Krejci",
@@ -805,7 +816,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Damian Lillard",
@@ -816,7 +827,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Shaedon Sharpe",
@@ -827,7 +838,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Robert Williams III",
@@ -838,7 +849,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Chris Youngblood",
@@ -849,7 +860,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "John Collins",
@@ -860,7 +871,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Cade Cunningham",
@@ -871,7 +882,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jalen Duren",
@@ -882,7 +893,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ugonna Onyenso",
@@ -893,7 +904,7 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Taurean Prince",
@@ -904,18 +915,95 @@
       "active": true,
       "first_reported_at": "2026-12-25T22:00-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Tolu Smith",
-      "status": "Questionable",
+      "status": "Out",
       "reason": "Injury/Illness - Left Knee Sprain",
       "team": "Detroit Pistons",
       "game_date": "12/27/2026",
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Johnny Furphy",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Right Knee Injury Management",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Tyrese Haliburton",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Hamstring Strain",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Quenton Jackson",
+      "status": "Out",
+      "reason": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "T.J. McConnell",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Left Hamstring Injury Management",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Aaron Nesmith",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Ankle Soreness",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Ben Sheppard",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Meniscus Tear",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Pascal Siakam",
+      "status": "Out",
+      "reason": "Personal Reasons",
+      "team": "Indiana Pacers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Trevon Brazile",
@@ -926,7 +1014,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "DeMar DeRozan",
@@ -937,7 +1025,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Rui Hachimura",
@@ -948,7 +1036,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Spencer Jones",
@@ -959,7 +1047,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Joan Beringer",
@@ -970,7 +1058,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jaylen Clark",
@@ -981,7 +1069,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Donte DiVincenzo",
@@ -992,7 +1080,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Anthony Edwards",
@@ -1003,7 +1091,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Bones Hyland",
@@ -1014,7 +1102,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jonathan Kuminga",
@@ -1025,7 +1113,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Terrence Shannon Jr",
@@ -1036,7 +1124,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Rocco Zikarsky",
@@ -1047,7 +1135,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Jimmy Butler III",
@@ -1058,7 +1146,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Stephen Curry",
@@ -1069,7 +1157,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "De'Anthony Melton",
@@ -1080,7 +1168,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Moses Moody",
@@ -1091,7 +1179,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Kristaps Porzingis",
@@ -1102,7 +1190,84 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "GG Jackson",
+      "status": "Out",
+      "reason": "Injury/Illness - Left 5th Metatarsal Fracture",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Ty Jerome",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Hamstring Strain",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Karim Lopez",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Hamstring Strain",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Kris Murray",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Low Back Soreness",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Scotty Pippen Jr.",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Low Back Soreness",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Quinten Post",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Ankle Sprain",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Richie Saunders",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Knee Surgery",
+      "team": "Memphis Grizzlies",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Cameron Carr",
@@ -1113,7 +1278,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Luka Doncic",
@@ -1124,7 +1289,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Quentin Grimes",
@@ -1135,7 +1300,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Adou Thiero",
@@ -1146,7 +1311,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Joel Embiid",
@@ -1157,7 +1322,7 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ariel Hukporti",
@@ -1168,7 +1333,216 @@
       "active": true,
       "first_reported_at": "2026-12-27T14:45-05:00",
       "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-27T14:45-05:00"
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "LeBron James",
+      "status": "Out",
+      "reason": "Injury/Illness - Low Back/Sciatica Management",
+      "team": "Philadelphia 76ers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Bradley Beal",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Knee Injury Management",
+      "team": "LA Clippers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Darius Garland",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Ankle Sprain",
+      "team": "LA Clippers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Brandon Ingram",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Foot / Heel Injury Management",
+      "team": "LA Clippers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Isaiah Jackson",
+      "status": "Out",
+      "reason": "Injury/Illness - Illness",
+      "team": "LA Clippers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Baba Miller",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Right Foot Inflammation / Soreness",
+      "team": "LA Clippers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Jordan Miller",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Rotator Cuff Surgery",
+      "team": "LA Clippers",
+      "game_date": "12/27/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Malik Dia",
+      "status": "Out",
+      "reason": "G League - Two-Way",
+      "team": "New Orleans Pelicans",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "AJ Johnson",
+      "status": "Out",
+      "reason": "G League - On Assignment",
+      "team": "New Orleans Pelicans",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Jaron Pierre Jr.",
+      "status": "Out",
+      "reason": "G League - Two-Way",
+      "team": "New Orleans Pelicans",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Julian Reese",
+      "status": "Out",
+      "reason": "G League - Two-Way",
+      "team": "New Orleans Pelicans",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Scottie Barnes",
+      "status": "Out",
+      "reason": "Injury/Illness - Right Knee Strain",
+      "team": "Toronto Raptors",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Jamison Battle",
+      "status": "Questionable",
+      "reason": "Injury/Illness - Left Ankle Sprain",
+      "team": "Toronto Raptors",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Trayce Jackson-Davis",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Ankle Sprain",
+      "team": "Toronto Raptors",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Tyreke Key",
+      "status": "Out",
+      "reason": "G League - Two-Way",
+      "team": "Toronto Raptors",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Kawhi Leonard",
+      "status": "Out",
+      "reason": "Injury/Illness - Left Knee Surgery",
+      "team": "Toronto Raptors",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Christopher Cenac Jr.",
+      "status": "Questionable",
+      "reason": "G League - On Assignment",
+      "team": "Boston Celtics",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Dillon Mitchell",
+      "status": "Questionable",
+      "reason": "G League - Two-Way",
+      "team": "Boston Celtics",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
+    },
+    {
+      "name": "Amari Williams",
+      "status": "Questionable",
+      "reason": "G League - Two-Way",
+      "team": "Boston Celtics",
+      "game_date": "12/28/2026",
+      "active": true,
+      "first_reported_at": "2026-12-27T18:45-05:00",
+      "first_seen_source": "tracked_snapshot",
+      "last_reported_at": "2026-12-27T18:45-05:00"
     },
     {
       "name": "Ja Morant",
@@ -1249,45 +1623,6 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Tyrese Haliburton",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Hamstring Strain",
-      "team": "Indiana Pacers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Quenton Jackson",
-      "status": "Out",
-      "reason": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
-      "team": "Indiana Pacers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Ben Sheppard",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Meniscus Tear",
-      "team": "Indiana Pacers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Braden Smith",
       "status": "Out",
       "reason": "G League - Two-Way",
@@ -1327,32 +1662,6 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Malik Dia",
-      "status": "Out",
-      "reason": "G League - Two-Way",
-      "team": "New Orleans Pelicans",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "AJ Johnson",
-      "status": "Out",
-      "reason": "G League - On Assignment",
-      "team": "New Orleans Pelicans",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Bennedict Mathurin",
       "status": "Available",
       "reason": "Injury/Illness - Left Plantar Fasciitis",
@@ -1379,87 +1688,9 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Jaron Pierre Jr.",
-      "status": "Out",
-      "reason": "G League - Two-Way",
-      "team": "New Orleans Pelicans",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Julian Reese",
-      "status": "Out",
-      "reason": "G League - Two-Way",
-      "team": "New Orleans Pelicans",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Scottie Barnes",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Knee Strain",
-      "team": "Toronto Raptors",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Jamison Battle",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Ankle Sprain",
-      "team": "Toronto Raptors",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Jaden Bradley",
       "status": "Out",
       "reason": "G League - On Assignment",
-      "team": "Toronto Raptors",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Trayce Jackson-Davis",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Ankle Sprain",
-      "team": "Toronto Raptors",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Kawhi Leonard",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Knee Surgery",
       "team": "Toronto Raptors",
       "game_date": "12/26/2026",
       "active": false,
@@ -1693,123 +1924,6 @@
       "last_reported_at": "2026-12-26T18:30-05:00"
     },
     {
-      "name": "GG Jackson",
-      "status": "Out",
-      "reason": "Injury/Illness - Left 5th Metatarsal Fracture",
-      "team": "Memphis Grizzlies",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Ty Jerome",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Hamstring Strain",
-      "team": "Memphis Grizzlies",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Karim Lopez",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Hamstring Strain",
-      "team": "Memphis Grizzlies",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Quinten Post",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Ankle Sprain",
-      "team": "Memphis Grizzlies",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Richie Saunders",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Knee Surgery",
-      "team": "Memphis Grizzlies",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Bradley Beal",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Knee Injury Management",
-      "team": "LA Clippers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Darius Garland",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Ankle Sprain",
-      "team": "LA Clippers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Isaiah Jackson",
-      "status": "Out",
-      "reason": "Injury/Illness - Illness",
-      "team": "LA Clippers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Jordan Miller",
-      "status": "Out",
-      "reason": "Injury/Illness - Left Rotator Cuff Surgery",
-      "team": "LA Clippers",
-      "game_date": "12/26/2026",
-      "active": false,
-      "first_reported_at": "2026-12-25T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-26T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Andrew Wiggins",
       "status": "Available",
       "reason": "Injury/Illness - Low Back Spasms",
@@ -1823,35 +1937,9 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Amari Williams",
-      "status": "Out",
-      "reason": "Injury/Illness - Wisdom Teeth Extraction",
-      "team": "Boston Celtics",
-      "game_date": "12/25/2026",
-      "active": false,
-      "first_reported_at": "2026-12-23T15:30-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-25T22:00-05:00",
-      "cleared_from_feed_at": "2026-12-27T14:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Adem Bona",
       "status": "Available",
       "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
-      "team": "Philadelphia 76ers",
-      "game_date": "12/25/2026",
-      "active": false,
-      "first_reported_at": "2026-12-24T22:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-25T22:00-05:00",
-      "cleared_from_feed_at": "2026-12-26T14:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "LeBron James",
-      "status": "Available",
-      "reason": "Injury/Illness - Low Back/Sciatica Management",
       "team": "Philadelphia 76ers",
       "game_date": "12/25/2026",
       "active": false,
@@ -2005,32 +2093,6 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Christopher Cenac Jr.",
-      "status": "Available",
-      "reason": "G League - On Assignment",
-      "team": "Boston Celtics",
-      "game_date": "12/23/2026",
-      "active": false,
-      "first_reported_at": "2026-12-22T22:15-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-23T22:15-05:00",
-      "cleared_from_feed_at": "2026-12-24T15:30-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Dillon Mitchell",
-      "status": "Available",
-      "reason": "G League - Two-Way",
-      "team": "Boston Celtics",
-      "game_date": "12/23/2026",
-      "active": false,
-      "first_reported_at": "2026-12-22T22:15-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-23T22:15-05:00",
-      "cleared_from_feed_at": "2026-12-24T15:30-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Neemias Queta",
       "status": "Available",
       "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
@@ -2152,32 +2214,6 @@
       "status": "Available",
       "reason": "Injury/Illness - Neck Soreness",
       "team": "Memphis Grizzlies",
-      "game_date": "12/23/2026",
-      "active": false,
-      "first_reported_at": "2026-12-22T22:15-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-23T22:15-05:00",
-      "cleared_from_feed_at": "2026-12-25T15:30-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Johnny Furphy",
-      "status": "Available",
-      "reason": "Injury/Illness - Left Knee Injury Management",
-      "team": "Indiana Pacers",
-      "game_date": "12/23/2026",
-      "active": false,
-      "first_reported_at": "2026-12-22T22:15-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-23T22:15-05:00",
-      "cleared_from_feed_at": "2026-12-25T15:30-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "T.J. McConnell",
-      "status": "Available",
-      "reason": "Injury/Illness - Left Hamstring Injury Management",
-      "team": "Indiana Pacers",
       "game_date": "12/23/2026",
       "active": false,
       "first_reported_at": "2026-12-22T22:15-05:00",
@@ -2879,19 +2915,6 @@
       "name": "Aaron Gordon",
       "status": "Out",
       "reason": "Return to Competition Reconditioning",
-      "team": "LA Clippers",
-      "game_date": "12/20/2026",
-      "active": false,
-      "first_reported_at": "2026-12-19T20:45-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-20T18:30-05:00",
-      "cleared_from_feed_at": "2026-12-21T17:30-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Brandon Ingram",
-      "status": "Probable",
-      "reason": "Injury/Illness - Head Contusion",
       "team": "LA Clippers",
       "game_date": "12/20/2026",
       "active": false,
@@ -3708,19 +3731,6 @@
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
-      "name": "Scotty Pippen Jr.",
-      "status": "Questionable",
-      "reason": "Injury/Illness - Lumbar Disc Herniation",
-      "team": "Memphis Grizzlies",
-      "game_date": "12/08/2026",
-      "active": false,
-      "first_reported_at": "2026-12-04T23:15-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-08T20:15-05:00",
-      "cleared_from_feed_at": "2026-12-11T02:30-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
       "name": "Dejounte Murray",
       "status": "Out",
       "reason": "Return to Competition Reconditioning",
@@ -3939,19 +3949,6 @@
       "first_seen_source": "tracked_snapshot",
       "last_reported_at": "2026-12-02T08:00-05:00",
       "cleared_from_feed_at": "2026-12-06T17:15-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Stephon Castle",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Hip Injury Management",
-      "team": "San Antonio Spurs",
-      "game_date": "12/02/2026",
-      "active": false,
-      "first_reported_at": "2026-12-02T08:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-12-02T08:00-05:00",
-      "cleared_from_feed_at": "2026-12-03T12:15-05:00",
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
@@ -4459,32 +4456,6 @@
       "first_seen_source": "tracked_snapshot",
       "last_reported_at": "2026-11-23T21:00-05:00",
       "cleared_from_feed_at": "2026-11-24T18:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Aaron Nesmith",
-      "status": "Out",
-      "reason": "Injury/Illness - Right Foot Soreness",
-      "team": "Indiana Pacers",
-      "game_date": "11/23/2026",
-      "active": false,
-      "first_reported_at": "2026-11-23T21:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-11-23T21:00-05:00",
-      "cleared_from_feed_at": "2026-11-26T18:45-05:00",
-      "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
-    },
-    {
-      "name": "Pascal Siakam",
-      "status": "Available",
-      "reason": "Injury/Illness - Left Hip Injury Management",
-      "team": "Indiana Pacers",
-      "game_date": "11/23/2026",
-      "active": false,
-      "first_reported_at": "2026-11-23T21:00-05:00",
-      "first_seen_source": "tracked_snapshot",
-      "last_reported_at": "2026-11-23T21:00-05:00",
-      "cleared_from_feed_at": "2026-11-26T18:45-05:00",
       "clearance_note": "Absent from a later game-specific report covering this team; not medical clearance."
     },
     {
